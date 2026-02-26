@@ -1,0 +1,8 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Ensure full height for mobile app feel */
+html, body, #root {
+  height: 100%;
+}

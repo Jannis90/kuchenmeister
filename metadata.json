@@ -1,0 +1,7 @@
+{
+  "name": "Küchenmeister",
+  "description": "Verwalte deine Lebensmittelvorräte, erhalte KI-generierte Rezeptvorschläge und plane deine Woche.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
